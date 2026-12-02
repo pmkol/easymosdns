@@ -1518,8 +1518,6 @@
 123hala.com
 123hao.com
 123huaiyun.com
-123juzi.com
-123juzi.net
 123kanfang.com
 123langlang.com
 123lm.com
@@ -8611,6 +8609,7 @@
 95xiu.com
 95ye.com
 95yijing.com
+95ykf.com
 960123.com
 960638.com
 96090090.com
@@ -19898,6 +19897,7 @@ chatnos.com
 chatopera.com
 chatppt.com
 chatqp.net
+chatterflycdn.com
 chatvgx.com
 chatyygpt.com
 ch-auto.com
@@ -20785,6 +20785,7 @@ chinahotelgz.com
 china-house.com
 chinahpa.org
 china-hp.com
+chinahpsy.com
 chinahqjjw.com
 chinahr.com
 china-hrg.com
@@ -63759,6 +63760,7 @@ meiyue.com
 meiyujt.net
 meiyuko.com
 meiyuwang.com
+meizgd.com
 meizhan.com
 meizhandian.com
 meizhanggui.cc
@@ -73247,8 +73249,10 @@ qifeizn.com
 qifeng.com
 qifeng-safety.com
 qifenxiao.com
+qifu.com
 qifuip.com
 qifu.me
+qifu.tech
 qigonggate.com
 qigongworld.net
 qigousoft.com
@@ -83435,6 +83439,7 @@ stylechina.com
 styles-sys.com
 stzc.com
 stztz.com
+stzy.com
 stzzx.com
 suaee.com
 suan5.com
@@ -91277,6 +91282,7 @@ victory-inflight.com
 viczz.com
 vid12060hl.com
 viday.org
+vidda.tv
 videaba.com
 videasoft.com
 video2b.com
