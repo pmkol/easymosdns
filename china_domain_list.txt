@@ -129,7 +129,6 @@
 010p.cc
 010shangpu.com
 010xiongdi.com
-010.xn--5tzm5g
 010zaixian.com
 011.com
 011.xin
@@ -198,7 +197,6 @@
 020job.com
 020.net
 020trvl.com
-020.xn--5tzm5g
 020xue.com
 020ym.com
 020zp.net
@@ -229,7 +227,6 @@
 021tk.com
 021van.com
 021wfz.com
-021.xn--5tzm5g
 021yongzhuo.com
 021zhuang.com
 021zsb.com
@@ -281,7 +278,6 @@
 025tongfeng.com
 025tuanjian.com
 025xl.com
-025.xn--5tzm5g
 025zp.com
 026hao.com
 026idc.com
@@ -54850,6 +54846,7 @@ jszs.com
 jszsgroup.cc
 jszs-group.com
 jszwpx.com
+jszxpm.com
 jszxsw.com
 jszygp.com
 jszygs.com
@@ -66346,6 +66343,7 @@ nagagame.net
 nagain.com
 nagcloudcs.com
 nagezan.net
+nagi.fun
 nahuayuan.com
 nahuiyi.com
 nahuo8.com
@@ -78094,6 +78092,7 @@ sdtkgl.com
 sdtlpm.com
 sdtlyyjt.com
 sdtryyjt.com
+sdtsdt.net
 sdtwxx.com
 sdtxmq.com
 sdtylq.net
@@ -81348,6 +81347,7 @@ sinvta.com
 sinyuan.com
 sinzk.com
 siobp.com
+sioeye.com
 siomxity.com
 siomxity.net
 sipai.com
@@ -96746,6 +96746,7 @@ xgzrs.com
 xh0523.com
 xh1958.com
 xh39.com
+xhair.pro
 xhaiwai.com
 xhante.com
 xh-arch.com
@@ -109942,6 +109943,7 @@ zzkehui.com
 zzkjgy.com
 zzkk.cc
 zzksjx.com
+zzlcjj.xyz
 zzlgxy.net
 zzlinggong.com
 zzliot.com
