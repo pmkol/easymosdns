@@ -292,6 +292,7 @@ full:dnl-19.geo.kaspersky.com
 full:dns.corp.google.com
 full:docs.microsoft.com
 full:docs.oracle.com
+full:dora-control.cdnetworks.com
 full:doubleclick-cn.net
 full:doubleclick.net
 full:downloadcenter.samsung.com
