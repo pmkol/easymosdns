@@ -732,6 +732,7 @@ full:qgadmin.qcpp1.net
 full:qgadmin.qpdp1.net
 full:qh.dlservice.microsoft.com
 full:qiao-cn.com
+full:qi.lenovo.com
 full:qpx.googleflights.net
 full:qualysapi.qatp1.net
 full:qualysapi.qcpp1.net
@@ -927,6 +928,7 @@ full:titlestorage.xboxlive.com
 full:tj-pod1-smp-device.apple.com
 full:tj-pod2-smp-device.apple.com
 full:tj-pod3-smp-device.apple.com
+full:tokyo.skypixel.com
 full:toolbarqueries.google.com
 full:tools.deploy.akamai.com
 full:tools.google.com
