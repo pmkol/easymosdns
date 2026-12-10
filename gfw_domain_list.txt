@@ -17092,7 +17092,6 @@ ntp-tk02.ocn.ad.jp
 ntp.tohoku.ac.jp
 ntp.t.ring.gr.jp
 ntp.tut.ac.jp
-ntp.ufe.cz
 ntten-mg.buzz
 nu36.vip
 nu-bay.com
@@ -19295,6 +19294,8 @@ qwant.com
 qwant.de
 qwant.fr
 qwant.it
+qwen.ai
+qwenlm.ai
 qysg7.buzz
 qysg8.buzz
 qysg.cc
@@ -22508,7 +22509,6 @@ timefxapp.com
 time.gov
 timelinestoryteller.com
 time-messenger.ru
-time.nrc.ca
 timerbank.ru
 timesmembership.com
 timesnownews.com
