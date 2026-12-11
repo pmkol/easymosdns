@@ -645,6 +645,7 @@ full:ocsp.apple.com
 full:ocsp-data.us.cdnetworks.com
 full:ocsp-lb.apple.com.akadns.net
 full:ocsp.pki.goog
+full:ocsp.us.cdnetworks.com
 full:oemsoc.download.prss.microsoft.com
 full:oemsocuat.download.prss.microsoft.com
 full:officecdn.microsoft.com
@@ -695,6 +696,7 @@ full:p9-juejin.byteimg.com
 full:pagead-googlehosted.l.google.com
 full:pancake.apple.com
 full:pancake.cdn-apple.com.akadns.net
+full:partner.cdnetworks.com
 full:partner.globalsign.com
 full:pba0.apple.com
 full:p.cdn.persaas.dell.com
@@ -919,6 +921,7 @@ full:tcl.com.ru
 full:techstop.corp.google.com
 full:test.bugs-qa.chromium.org
 full:test.gbugs-qa.chromium.org
+full:test.qi.lenovo.com
 full:tf-feedback.itunes.apple.com
 full:thinkcloud.lenovo.com
 full:tiles.xbox.com
