@@ -19296,6 +19296,7 @@ qwant.de
 qwant.fr
 qwant.it
 qwen.ai
+qwen.com
 qwenlm.ai
 qysg7.buzz
 qysg8.buzz
