@@ -1,6 +1,6 @@
 f468fe12facde9a407472c6a1b179fcc  ad_domain_list.txt
 8fea299b1def05620b9adb1068c84cdb  cdn_domain_list.txt
-15f0995c19c3d3c3e6fa6987869e1af6  china_domain_list.txt
+e02af7d574660466bd11f0f5a094694a  china_domain_list.txt
 86f4975d9fb772799bf87728dfbc782a  china_ip_list.txt
 b9979cd7a38a01837e60885b6e96320f  gfw_domain_list.txt
 97077434d618a4c345c63d22e7166778  gfw_ip_list.txt
