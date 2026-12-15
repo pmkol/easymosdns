@@ -1318,6 +1318,7 @@ alefbank.com
 alexa.com
 alexanderstreet.com
 alfabank.ru
+alfabank.sale
 alfabank.st
 alfadirect.ru
 alfa.me
@@ -21986,6 +21987,7 @@ tb-esim.ru
 tbib.org
 tb.pro
 tbr.tangbr.net
+tb.ru
 tbsec.org
 tbsn.org
 tbssqh.org
@@ -22866,6 +22868,7 @@ tsplines.com
 tsquare.tv
 tssp.best
 t-static.ru
+t-static-wv.ru
 t-stekovka.ru
 tsthai.com
 tsukubabank.co.jp
