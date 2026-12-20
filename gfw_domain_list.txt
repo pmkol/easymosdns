@@ -4367,6 +4367,7 @@ boldgrid.com
 bolehvpn.net
 bollywoodlife.com
 boltdns.net
+bolt.new
 bondagecomixxx.net
 bondagesex-xxx.com
 bondagesm.xyz
@@ -10566,6 +10567,8 @@ gopetition.com
 gopivotal.com
 gopivotal.net
 goporngate.com
+goq.co.jp
+goqsystem.com
 goragay.com
 gordonmoore.com
 goreforum.com
@@ -14360,6 +14363,9 @@ lordofultima.com
 lostbetsgames.com
 lotcrap.com
 louisvuitton.com
+lovable.app
+lovable.dev
+lovableproject.com
 lovart.ai
 love4porn.com
 love6.tv
@@ -20606,6 +20612,7 @@ sgspe.de
 sgspt.buzz
 sh83.xyz
 shadbase.com
+shadcn.com
 shadeyouvpn.com
 shadowcomplex.com
 shadowlaunch.com
@@ -23015,6 +23022,7 @@ turbo.com
 turbogvideos.com
 turbohide.com
 turbopages.org
+turborepo.dev
 turborepo.org
 turbotax.com
 turkeyblocks.org
@@ -23477,6 +23485,9 @@ uyghurstudies.org
 uyghurtribunal.com
 uygur.fc2web.com
 uymaarip.com
+v0.app
+v0.com
+v0.dev
 v2ex.co
 v2ex.com
 v2fly.org
@@ -23656,10 +23667,12 @@ vercel.com
 vercel.dev
 vercel-dns.com
 vercel.events
+vercel-insights.com
 vercel.live
 vercel.pub
 vercel.sh
 vercel-status.com
+vercel-storage.com
 vercel.store
 vercomicsporno.xxx
 verhentai.tv
