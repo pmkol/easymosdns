@@ -3620,6 +3620,7 @@ binance.cloud
 binancecnt.com
 binance.co
 binance.com
+binancefuture.com
 binance.info
 binance.me
 binance.net
@@ -6590,6 +6591,7 @@ dell.uz
 dell.vg
 dell.vn
 deltacredit.ru
+delta-dubbing.online
 deluxe.com.hk
 delvenetworks.com
 demandware.com
@@ -19627,6 +19629,7 @@ redditmedia.com
 redditspace.com
 redditstatic.com
 redditstatus.com
+reddituploads.com
 redfaptube.com
 redgifs.com
 redhat.com
@@ -23690,6 +23693,7 @@ ventureswell.com
 veporn.com
 vepornhd.club
 veporno.net
+vercel-analytics.com
 vercel.app
 vercel.blog
 vercel.com
@@ -23697,6 +23701,7 @@ vercel.dev
 vercel-dns.com
 vercel.events
 vercel-insights.com
+vercel.link
 vercel.live
 vercel.pub
 vercel.sh
