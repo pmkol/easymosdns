@@ -922,6 +922,7 @@ adporn.cc
 adpornu.xyz
 adsadvisor.io
 ads-api.duolingo.com
+ads-api.tiktok.com
 adsense.com
 adsensecustomsearchads.com
 adsenseformobileapps.com
@@ -935,6 +936,8 @@ adskengpp.net
 adskengpr.net
 ads-pixiv.net
 ads.sber.ru
+ads-sg.tiktok.com
+ads.tiktok.com
 ads-twitter.com
 ads.viqeo.tv
 ads.yahoo.com
@@ -1737,6 +1740,7 @@ analvids.com
 analytics-alv.google.com
 analytics.cloud.unity3d.com
 analytics.facebook.com
+analytics-sg.tiktok.com
 analytics.tiktok.com
 analytics.vk.com
 analytics.vpc.duolingo.com
@@ -2219,6 +2223,7 @@ apple.xyz
 applezh.com
 applf.com
 applfe.com
+applicationinsights.azure.com
 applicationinsights.io
 applicationinsights.net
 applle.com
@@ -12424,7 +12429,6 @@ imtagram.com
 imtintl.com
 imzog.com
 inaporn.com
-in.applicationinsights.azure.com
 inasian.club
 in-bank.ru
 inbox.ru
@@ -12590,6 +12594,7 @@ institut-tibetain.org
 insuyo.xyz
 intagram.com
 intagrm.com
+int-azure-api.net
 intc.com
 integral7.com
 intel.ac
@@ -16469,6 +16474,7 @@ namethatpornad.com
 namethatporn.com
 namu.wiki
 nan-net.com
+nano.org
 nanopool.org
 nantobank.co.jp
 nanyang.com
@@ -19769,6 +19775,7 @@ regex101.com
 regiongold.com
 registerhulu.com
 registeridm.com
+regprivate.ru
 reg.ru
 reiporno.com
 relap.mail.ru
@@ -21678,6 +21685,7 @@ starlink.com
 starott.com
 starp2p.com
 starplus.com
+starrails.com
 starship-ent.com
 starsze.icu
 start.com
@@ -23592,6 +23600,7 @@ ustream.tv
 usvimosquito.com
 usvimosquitoproject.com
 utdstc.com
+utopia.cool
 utopianpal.com
 uug22.com
 uug23.com
@@ -25080,6 +25089,7 @@ windows.net
 windows.nl
 windowsphone.com
 windowsphone-int.com
+windows-ppe.net
 windowssearch.com
 windowsuem.com
 windowsupdate.com
