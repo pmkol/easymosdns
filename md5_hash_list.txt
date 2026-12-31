@@ -2,5 +2,5 @@
 c2eb5f2fa9b5b7e0798b94406fb15f64  cdn_domain_list.txt
 24dbde0c671848e8501ff00c09bc9109  china_domain_list.txt
 c64a227d6f1d16b39d1ff3944efc70f3  china_ip_list.txt
-6a05fb4fb5fa47b1d68730deb2367610  gfw_domain_list.txt
+133a7154b556f8359f5377c0405b56b9  gfw_domain_list.txt
 97077434d618a4c345c63d22e7166778  gfw_ip_list.txt
